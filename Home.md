@@ -6,7 +6,7 @@ Welcome to the hub wiki!
 
 # Table of Contents
 1. [My Topic Title](#My-Topic-Title)
-2. [My Topic Subtitle](#my-topic-subtitle)
+2. [My Topic Subtitle](/_edit#this-is-a-long-heading)
 
 ## Heading 2
  It has user guide, user manual
@@ -15,8 +15,7 @@ Welcome to the hub wiki!
 ---|---|---
 |1|INDHU|1995|
 
-### Heading 3
-
+###  This is a long heading
 |col1|col2|col3|
 ---|---|---
 |col1 text|col2 text|col3 text|
