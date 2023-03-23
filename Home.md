@@ -11,6 +11,13 @@ Welcome to the hub wiki!
 ## Heading 2
  It has user guide, user manual
 
+<div align="left">
+<a href="https://www.youtube.com/watch?v=Z-vZuBXoCmk">
+<img src="https://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg
+"style="width:100%">
+</a>
+</div>
+
 |S.NO|NAME|NUMBER|
 ---|---|---
 |1|INDHU|1995|
