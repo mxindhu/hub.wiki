@@ -2,6 +2,8 @@ Welcome to the hub wiki!
 # Heading 1
  Technical Writing is professional communicating documentation
 
+[jordan.stanchev@jpdouc.com](mailto:jordan.stanchev@jpdocu.com)
+
 ## Heading 2
  It has user guide, user manual
 
