@@ -7,16 +7,16 @@ Welcome to the hub wiki!
 # Table of Contents
 1. [My Topic Title](#My-Topic-Title)
 2. [My Topic Subtitle](#this-is-a-long-heading)
+<div align="left">
+<a href="https://www.youtube.com/watch?v=Z-vZuBXoCmk">
+<img src="https://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg"style="width:100%">
+</a>
+</div>
 
 ## Heading 2
  It has user guide, user manual
 
-<div align="left">
-<a href="https://www.youtube.com/watch?v=Z-vZuBXoCmk">
-<img src="https://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg
-"style="width:100%">
-</a>
-</div>
+
 
 |S.NO|NAME|NUMBER|
 ---|---|---
