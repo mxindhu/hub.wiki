@@ -4,6 +4,10 @@ Welcome to the hub wiki!
 
 [jordan.stanchev@jpdouc.com](mailto:jordan.stanchev@jpdocu.com)
 
+# Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My Topic Subtitle](#my-topic-subtitle)
+
 ## Heading 2
  It has user guide, user manual
 
